@@ -1,4 +1,13 @@
 .main {
   padding-left: 2rem;
   min-width: 79vh;
+  max-width: 100%;
+}
+
+@media (width < 850px) {
+  .main {
+    max-width: 100%;
+    min-width: 100%;
+    padding: 10px;
+  }
 }

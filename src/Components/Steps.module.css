@@ -14,3 +14,21 @@
   flex-direction: column;
   gap: 1.5rem;
 }
+
+@media (width < 850px) {
+  .Steps {
+    background-image: url("../assets/images/bg-sidebar-mobile.svg");
+
+    position: fixed;
+    top: 0;
+    z-index: -1;
+    width: 120%;
+    left: -10%;
+    height: 150px;
+  }
+
+  .Steps ul {
+    flex-direction: row;
+    justify-content: center;
+  }
+}

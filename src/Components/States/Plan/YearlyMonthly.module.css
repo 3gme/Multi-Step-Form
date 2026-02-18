@@ -1,0 +1,48 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #f8f9fe;
+  padding: 0.8rem 1.5rem;
+  border-radius: 12px;
+  width: fit-content;
+  font-weight: 500;
+  user-select: none;
+  width: 100%;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+span {
+  color: #9699ab;
+  transition: 0.2s;
+}
+
+.active {
+  color: #02295a;
+}
+
+.switch {
+  width: 45px;
+  height: 22px;
+  background: #02295a;
+  border-radius: 20px;
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 3px;
+  transition: 0.3s;
+}
+
+.circle {
+  width: 16px;
+  height: 16px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.yearly .circle {
+  transform: translateX(20px);
+}

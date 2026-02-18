@@ -1,0 +1,62 @@
+.plan {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+
+  border: 1px solid var(--Grey-500);
+  border-radius: 5px;
+
+  cursor: pointer;
+
+  img {
+    width: 35px;
+    aspect-ratio: 1/1;
+    margin-bottom: 2rem;
+  }
+
+  h5 {
+    color: var(--Blue-950);
+    font-size: 1rem;
+    margin-bottom: .4rem;
+  }
+
+  p {
+    color: lightgray;
+    font-size: 0.7rem;
+  }
+
+}
+
+.plan .monthFree {
+  color: var(--Blue-950);
+  margin-top: 5px;
+}
+
+.plan.active {
+  background-color: var(--Blue-50);
+  border-color: var(--Blue-950);
+}
+
+.plan:hover {
+  border-color: var(--Blue-950);
+
+}
+
+@media (width < 850px) {
+  .plan {
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+
+    img {
+      margin-bottom: 0;
+      margin-right: 10px;
+    }
+
+    .monthFree {
+      margin: 0;
+      margin-left: auto;
+    }
+  }
+}

@@ -8,7 +8,7 @@ function ControlButton() {
   return (
     <div className={styles.box}>
       {step > 1 && <ButtonBack />}
-      <ButtonNext />
+      <ButtonNext isSubmit={step === 1} />
     </div>
   );
 }

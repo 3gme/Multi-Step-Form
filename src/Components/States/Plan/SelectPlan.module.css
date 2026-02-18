@@ -1,0 +1,34 @@
+.box {
+  max-width: 500px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.box>div>p {
+  color: var(--Grey-500);
+  margin-bottom: 2rem;
+}
+
+.plans {
+  margin-top: 2.5rem;
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+
+  li {
+    width: calc((100% / 3) - 45px);
+  }
+}
+
+@media (width < 850px) {
+  .plans {
+    flex-direction: column;
+  }
+
+  .plans li {
+    width: 100%;
+  }
+}

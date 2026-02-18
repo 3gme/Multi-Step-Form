@@ -22,13 +22,21 @@
   transition: 0.5s;
 }
 
-.title .step div p:first-child {
+.step div p:first-child {
   font-size: .9rem;
   margin-bottom: 2px;
-  color: var(--Blue-300);
+  color: var(--Grey-500);
 }
 
 .step div p:last-child {
   font-weight: bold;
   color: var(--Blue-100);
+}
+
+@media (width < 850px) {
+
+  .step div p:first-child,
+  .step div p:last-child {
+    display: none;
+  }
 }

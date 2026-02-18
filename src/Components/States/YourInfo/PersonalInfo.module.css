@@ -1,5 +1,6 @@
 .form {
   max-width: 500px;
+  min-width: 100%;
   padding: 2rem;
 }
 
@@ -10,7 +11,7 @@ h1 {
 }
 
 .form p {
-  color: var(--Gray-500);
+  color: var(--Grey-500);
   margin-bottom: 2rem;
 }
 

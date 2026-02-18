@@ -1,18 +1,22 @@
 .button {
   margin-top: 2rem;
   padding: 0.9rem 1.5rem;
-  background: var(--Blue-950);
-
-  color: white;
+  color: grey;
   border: none;
   border-radius: 8px;
   cursor: pointer;
   font-weight: 500;
   transition: 0.2s;
+  background-color: transparent;
 
-  margin-left: auto;
 }
 
 .button:hover {
-  background: var(--Purple-600);
+  color: var(--Blue-950);
+}
+
+@media (width < 850px) {
+  .button {
+    margin-top: 0;
+  }
 }

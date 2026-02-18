@@ -6,11 +6,11 @@ function ButtonBack() {
 
   return (
     <button
-      type="submit"
+      type="button"
       className={styles.button}
       onClick={() => setStep((step) => step - 1)}
     >
-      Next Step
+      Go Back
     </button>
   );
 }

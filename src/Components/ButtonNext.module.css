@@ -16,3 +16,17 @@
 .button:hover {
   background: var(--Purple-600);
 }
+
+.confirm {
+  background: var(--Purple-600);
+}
+
+.confirm:hover {
+  opacity: 0.9;
+}
+
+@media (width < 850px) {
+  .button {
+    margin-top: 0;
+  }
+}

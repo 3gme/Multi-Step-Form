@@ -16,3 +16,16 @@
   height: calc(560px);
   box-shadow: 0 0 15px rgb(232, 227, 227);
 }
+
+@media (width < 850px) {
+  .layout {
+    grid-template-columns: 1fr;
+    margin-top: 7rem;
+  }
+
+  .container {
+    height: fit-content;
+    overflow-y: auto;
+    margin-bottom: 3rem;
+  }
+}

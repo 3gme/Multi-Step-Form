@@ -22,10 +22,9 @@ function PersonalInfo({ onNext }) {
 
     if (Object.keys(newErrors).length === 0) {
       console.log({ name, email, phone });
+      setStep((step) => step + 1);
       if (onNext) onNext();
     }
-
-    setStep((step) => step + 1);
   }
 
   return (

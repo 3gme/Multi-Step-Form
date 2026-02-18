@@ -1,4 +1,18 @@
 .box {
   display: flex;
   justify-content: space-between;
+  margin-top: auto;
+}
+
+@media (width < 850px) {
+  .box {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin-top: 0;
+    padding: 1rem;
+    background-color: var(--White);
+    z-index: 20;
+  }
 }
