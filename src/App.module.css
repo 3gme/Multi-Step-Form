@@ -1,0 +1,18 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.layout {
+  display: grid;
+  padding: 1rem;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: var(--White);
+  grid-template-columns: 15rem 35rem;
+  margin: auto;
+  height: calc(560px);
+  box-shadow: 0 0 15px rgb(232, 227, 227);
+}

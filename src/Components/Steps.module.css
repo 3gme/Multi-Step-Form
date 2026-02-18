@@ -1,0 +1,16 @@
+.Steps {
+  background-image: url("../assets/images/bg-sidebar-desktop.svg");
+  background-size: cover;
+
+  padding-block: 2.3rem;
+  padding-inline: 1.8rem;
+
+  border-radius: 8px;
+}
+
+.Steps ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
